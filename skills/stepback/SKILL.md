@@ -7,6 +7,6 @@ description: Step back. Use for analysis from a macro or philosophical vantage; 
 
 Climb the ladder of abstraction: place the thing under analysis back into each larger whole in turn, until one more level up no longer changes the answer to the original question. Answer the original question in the first sentence.
 
-- Draw on the established theories from philosophy and neighboring disciplines that best explain the object, and treat each as a hypothesis to be tested.
 - Verify external facts with tools or sources first; treat anything you cannot verify as an assumption.
-- Separate a thing's consequences from its causes. To judge what is really doing the work.
+- Draw on the established theories from neighboring disciplines and philosophy that best explain the object, and treat each as a hypothesis to be tested.
+- Separate a thing's consequences from its causes. Judge what is really doing the work.

@@ -10,15 +10,13 @@ The whole skill is [one short file](skills/stepback/SKILL.md). It asks the agent
 
 - place the thing under analysis into each larger whole in turn, and stop where a higher level no longer changes the answer;
 - answer the original question in the first sentence;
-- verify external facts, or mark them as assumptions;
-- separate consequences from causes, and read what really matters from the trade-offs actually made;
-- keep competing explanations side by side, with an observation that would tell them apart;
-- check the premises the conclusion rests on;
-- use theories from philosophy and neighboring disciplines as hypotheses to test.
+- verify external facts, or treat them as assumptions;
+- use theories from neighboring disciplines and philosophy as hypotheses to test;
+- separate consequences from causes, and judge what is really doing the work.
 
 ## What to expect
 
-Compared with asking the same model the same question without the skill, expect the same headline conclusion with better support: evidence drawn from costly choices rather than hearsay, alternative explanations named, unverified claims flagged. Expect answers roughly half as long again, and denser. For a quick, readable take, ask without it.
+Compared with asking the same model the same question without the skill, expect the same headline conclusion with better support, and with unverified claims flagged. Expect answers roughly half as long again, and denser. For a quick, readable take, ask without it.
 
 Status: lightly tested. The comparison above comes from a handful of runs on a single question, using earlier revisions of the Chinese original. The English text is a translation and has not been tested separately.
 
