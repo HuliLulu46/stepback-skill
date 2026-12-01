@@ -1,4 +1,4 @@
-# zoom-out
+# stepback
 
 An agent skill for stepping back. It makes the agent climb the ladder of abstraction until going one level higher stops changing the answer, and holds the analysis to a few standards of evidence on the way up.
 
@@ -6,7 +6,7 @@ It is domain-neutral: it works on a product decision, a social phenomenon, or a 
 
 ## What it asks of the agent
 
-The whole skill is [one short file](skills/zoom-out/SKILL.md). It asks the agent to:
+The whole skill is [one short file](skills/stepback/SKILL.md). It asks the agent to:
 
 - place the thing under analysis into each larger whole in turn, and stop where a higher level no longer changes the answer;
 - answer the original question in the first sentence;
@@ -45,17 +45,17 @@ With the [skills CLI](https://github.com/vercel-labs/skills):
 npx skills add HuliLulu46/zoom-out-skill
 ```
 
-Or copy `skills/zoom-out` into your agent's skills directory, for example `~/.claude/skills/`.
+Or copy `skills/stepback` into your agent's skills directory, for example `~/.claude/skills/`.
 
-Then type `/zoom-out`, or just say "zoom out". The agent can also reach for it on its own when a fix keeps failing.
+Then type `/stepback`, or just say "step back". The agent can also reach for it on its own when a fix keeps failing.
 
 ## 中文版
 
-`skills/zoom-out/SKILL.zh-CN.md` 是中文原文。用中文提问时，可以用它替换 `SKILL.md`。
+`skills/stepback/SKILL.zh-CN.md` 是中文原文。用中文提问时，可以用它替换 `SKILL.md`。
 
 ## Acknowledgments
 
-The name comes from the code-focused `zoom-out` in [mattpocock/skills](https://github.com/mattpocock/skills). The wording follows that repository's `writing-for-agents` guidance.
+The wording follows the `writing-for-agents` guidance in [mattpocock/skills](https://github.com/mattpocock/skills).
 
 ## License
 

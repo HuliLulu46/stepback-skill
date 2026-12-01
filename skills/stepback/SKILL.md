@@ -1,9 +1,9 @@
 ---
-name: zoom-out
-description: Zoom out. Use for analysis from a macro or philosophical vantage; for probing the systemic mechanisms or the actors' design trade-offs that shape a phenomenon; for re-examining a problem premise that is limiting the options; or when the same obstacle keeps recurring after local fixes.
+name: stepback
+description: Step back. Use for analysis from a macro or philosophical vantage; for probing the systemic mechanisms or the actors' design trade-offs that shape a phenomenon; for re-examining a problem premise that is limiting the options; or when the same obstacle keeps recurring after local fixes.
 ---
 
-# Zoom Out
+# Step Back
 
 Climb the ladder of abstraction: place the thing under analysis back into each larger whole in turn, until one more level up no longer changes the answer to the original question. Answer the original question in the first sentence.
 
