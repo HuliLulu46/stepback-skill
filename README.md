@@ -40,7 +40,7 @@ Status: lightly tested. The comparison above comes from a handful of runs on a s
 With the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add HuliLulu46/zoom-out-skill
+npx skills add HuliLulu46/stepback-skill
 ```
 
 Or copy `skills/stepback` into your agent's skills directory, for example `~/.claude/skills/`.
